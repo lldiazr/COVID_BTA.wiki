@@ -1,1 +1,1 @@
-Dada la situación mundial derivada por la pandemia, nos preguntamos si dadas ciertas características demográficas los contagiados tienen mayor probabilidad de recuperarse o no 
+Teniendo en cuenta la situación actual derivada de la pandemia, nos preguntamos si dadas ciertas características demográficas los contagiados tienen mayor probabilidad de recuperarse. Se evaluó la situación en la ciudad de Bogotá.
